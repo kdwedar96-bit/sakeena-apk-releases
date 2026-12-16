@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
+  "versionCode": 8,
   "versionName": "1.1.0",
-  "downloadUrl": "https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/v1.1.0-build7/sakeena-release-review-1.1.0-build7.apk",
-  "notes": "مراجعة 1.1.0 (build 7): أيقونة مئذنة الغوري ذات الساق الواحدة والرأسين. هذا المعرّف الإنتاجي جديد؛ نسخ المراجعة السابقة لا تُرقّى إليه داخل التطبيق ولا تنتقل بياناتها المحلية. لا تتضمن هذه النسخة إشعارات دفع."
+  "downloadUrl": "https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/v1.1.0-build8/sakeena-release-1.1.0-build8.apk",
+  "notes": "سَكينة 1.1.0 (build 8): تحسين الودجت العريض لعرض الصلاة القادمة والعدّ التنازلي ومواقيت الصلوات الست، وتنقيح واجهة قارئ القرآن. فحص التحديثات يعمل عند فتح التطبيق؛ إشعارات FCM غير مفعّلة. لم تُفحص واجهتا الودجت والقرآن بصريًا على جهاز Android."
 }

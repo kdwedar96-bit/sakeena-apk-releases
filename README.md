@@ -4,14 +4,19 @@
 
 ## أحدث إصدار
 
-**1.1.0 — build 7**، معرّف التطبيق `com.khaled.sakeena`.
+**1.1.0 — build 8**، معرّف التطبيق `com.khaled.sakeena`.
 
-- [صفحة الإصدار وملف APK وملاحظاته](https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/tag/v1.1.0-build7)
-- [تنزيل APK](https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/v1.1.0-build7/sakeena-release-review-1.1.0-build7.apk)
+- [صفحة الإصدار وملاحظاته](https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/tag/v1.1.0-build8)
+- [تنزيل APK](https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/v1.1.0-build8/sakeena-release-1.1.0-build8.apk)
+- [بصمة SHA-256](https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/v1.1.0-build8/SHA256SUMS.txt)
 - بيان التحديث: `https://raw.githubusercontent.com/kdwedar96-bit/sakeena-apk-releases/main/latest.json`
 
-## التحديثات
+## التحديثات والإشعارات
 
-يتحقق التطبيق من بيان الإصدار داخل التطبيق عند فتحه أو العودة إليه. عند توفر إصدار أحدث، يعرض معلوماته ويفتح رابط التنزيل بعد اختيار المستخدم؛ لا ينزّل التطبيق APK ولا يثبّته تلقائيًا. خدمة FCM وإشعارات الدفع غير مهيأة.
+يتحقق التطبيق من بيان الإصدار عند فتحه. عند توفر إصدار أحدث، يعرض معلوماته ويفتح رابط التنزيل بعد اختيار المستخدم؛ لا ينزّل التطبيق APK ولا يثبّته تلقائيًا. إشعارات الدفع عبر Firebase Cloud Messaging (FCM) غير مفعّلة بعد.
 
-نسخ المراجعة السابقة استخدمت المعرّف المؤقت `com.example.prayer_time_prototype`. لذلك لا يمكن تحديثها مباشرة إلى `com.khaled.sakeena` ولا تنتقل بياناتها المحلية تلقائيًا. لم يُختبر build 7 على جهاز Android فعلي أو محاكي.
+## ملاحظات التوافق والتحقق
+
+يحافظ build 8 على معرّف التطبيق الإنتاجي `com.khaled.sakeena` وتوقيع build 7، ويمكن تثبيته كتحديث عليه. نسخ المراجعة الأقدم التي استخدمت المعرّف المؤقت `com.example.prayer_time_prototype` لا تُحدّث مباشرةً إلى هذا التطبيق ولا تنتقل بياناتها المحلية تلقائيًا.
+
+تغييرات الودجت وواجهة القرآن اجتازت مراجعة ملفات وموارد QA، لكنهما لم تُفحصا بصريًا على جهاز Android.

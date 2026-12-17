@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
+  "versionCode": 13,
   "versionName": "1.1.0",
-  "downloadUrl": "https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/v1.1.0-build12/sakeena-release-1.1.0-build12.apk",
-  "notes": "سَكينة 1.1.0 (build 12): تأكد خالد من إضافة الودجت العريض وتغيير حجمه بنجاح على Galaxy A56 (Android 17 / One UI 9)، وأفاد بأن تنبيهات الصلاة تعمل. يفحص التطبيق التحديثات عند فتحه؛ إشعارات FCM غير مفعّلة."
+  "downloadUrl": "https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/v1.1.0-build13/sakeena-release-1.1.0-build13.apk",
+  "notes": "سَكينة 1.1.0 (build 13): تحديثات للقرآن والأذكار، وضبط مواقيت الصلاة ومدن السفر، وبوصلة القبلة وخطة الختمة. اجتاز 96 اختبارًا آليًا وفحص QA الساكن؛ لم يُختبر على هاتف أو محاكي."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.0",
-  "downloadUrl": "https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/v1.1.0-build13/sakeena-release-1.1.0-build13.apk",
-  "notes": "سَكينة 1.1.0 (build 13): تحديثات للقرآن والأذكار، وضبط مواقيت الصلاة ومدن السفر، وبوصلة القبلة وخطة الختمة. اجتاز 96 اختبارًا آليًا وفحص QA الساكن؛ لم يُختبر على هاتف أو محاكي."
+  "versionCode": 14,
+  "versionName": "1.1.2",
+  "downloadUrl": "https://github.com/kdwedar96-bit/sakeena-apk-releases/releases/download/build-14/sakeena-1.1.2-build14-release.apk",
+  "notes": "تحديث سَكينة 1.1.2 (build 14): وضع ليلي للتطبيق كله، تحسينات قراءة المصحف، تقويم هجري في الرئيسية، وتصحيح توسيط رقم الآية. اجتاز flutter analyze بلا ملاحظات و147 اختبارًا ناجحًا."
 }

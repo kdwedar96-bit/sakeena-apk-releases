@@ -3,3 +3,4 @@
 66b0d0cb255e3976f3b06f13a18fd15182fae4974b0e4c63de574c1d9bcb3d4c  sakeena-1.2.0-build18-release.apk
 afdfec83c41a0a63c3cd8fb191c2f7e4e09e46bc453da18280dbcb6013f72d07  sakeena-1.2.1-build20.apk
 faf2da5afb52a8dc40e4d5f8d1d8106efa698966fbe8ef6f474cbe49db2d1abe  sakeena-1.2.2-build21-glass.apk
+5ad1a6d28d21728d883bbf61c1388c904066d623f44466b02b45ac5c6e93de82  sakeena-1.3.0-build22-r7.apk
